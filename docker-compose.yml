@@ -1,0 +1,40 @@
+
+services:
+  marital.api:
+    image: ${DOCKER_REGISTRY-}maritalapi
+    container_name: Mariatal.Api
+    build:
+      context: .
+      dockerfile: Marital.Api/Dockerfile
+    ports:
+      - 5000:8080
+      - 5001:8081
+
+  marital.database:
+    image: postgres:latest
+    container_name: Marital.Database
+    environment:
+      - POSTGRES_DB=marital
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+    volumes:
+      - ./.containers/db:/var/lib/postgresql/data
+    ports:
+      - 5432:5432
+  
+  marital.seq:
+    image: datalust/seq:latest
+    container_name: Marital.Seq
+    environment:
+      - ACCEPT_EULA=Y
+    ports:
+      - 5341:5341
+      - 8081:80
+
+  marital.redis:
+    image: redis:latest
+    container_name: Marital.Redis
+    restart: always
+    ports:
+      - 6379:6379 
+

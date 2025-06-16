@@ -1,0 +1,179 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{D1151280-3EBB-45AE-85AC-D04F723A7087}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		C:\Users\devsi\Documents\Downloads\02.3 - Building the First Module - Final\evently\Directory.Build.props = C:\Users\devsi\Documents\Downloads\02.3 - Building the First Module - Final\evently\Directory.Build.props
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{5AE80EBC-0E8C-4821-BF2A-94EA7D31D671}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API", "API", "{51F3C1EA-990E-4928-94D9-E55ABE2ADA80}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Modules", "Modules", "{6A807C4F-E375-4DFD-BDAE-B48D74EBDE2C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Api", "Marital.Api\Marital.Api.csproj", "{43ACB747-D0C6-4D89-985A-2AAE607CEA3A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "MMDA", "MMDA", "{578CAB25-B070-49BC-A3CD-0C6A263EE441}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{28CA7AE2-AC28-4A08-8901-C7A1D19921F3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.MMDA.Application", "..\Marital.Modules.MMDA.Application\Marital.Modules.MMDA.Application.csproj", "{2039BE80-AD87-4562-906D-6134E7F0EA68}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.MMDA.Domain", "..\Marital.Modules.MMDA.Domain\Marital.Modules.MMDA.Domain.csproj", "{355F3D83-614E-46D9-895F-E9007DDDF2B5}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.MMDA.Presentation", "..\Marital.Modules.MMDA.Presentation\Marital.Modules.MMDA.Presentation.csproj", "{7A12570D-600A-4DEC-8E26-B8099C20285E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.MMDA.Infrastructure", "..\Marital.Modules.MMDA.Infrastructure\Marital.Modules.MMDA.Infrastructure.csproj", "{A7312A3D-39C8-4906-B034-E33F633A2732}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Common", "Common", "{66AFB8CC-9807-4028-B259-E9C22D562B0C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Common.Application", "..\Marital.Common.Application\Marital.Common.Application.csproj", "{6865B45C-758A-42B6-9D56-B48CE7070649}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Common.Domain", "..\Marital.Common.Domain\Marital.Common.Domain.csproj", "{7DCD2819-F376-4E4D-B478-B6658BDFB127}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Common.Infrastructure", "..\Marital.Common.Infrastructure\Marital.Common.Infrastructure.csproj", "{1D574496-EC94-4B23-98E8-F62EC20120BC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Common.Presentation", "..\Marital.Common.Presentation\Marital.Common.Presentation.csproj", "{E2C49B4E-9C15-45F0-B82D-FB11F998D48A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Users", "Users", "{57123F32-DD82-4818-9480-679C86661C33}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.Users.Domain", "..\Marital.Modules.Users.Domain\Marital.Modules.Users.Domain.csproj", "{E619B6BB-67EA-4D27-BCCC-4A7D0F84FDC9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.Users.Application", "..\Marital.Modules.Users.Application\Marital.Modules.Users.Application.csproj", "{A3E6A071-9910-49C6-B6F3-8B4BF9C8AC26}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.Users.Infrastructure", "..\Marital.Modules.Users.Infrastructure\Marital.Modules.Users.Infrastructure.csproj", "{18151A2C-97EB-4E4D-B553-7D07153D1924}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.Users.Presentation", "..\Marital.Modules.Users.Presentation\Marital.Modules.Users.Presentation.csproj", "{2728B939-5E01-45F2-8805-5C68831858A7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Venue", "Venue", "{9B7BDCBA-B311-46DA-BE55-97ACC0BD16B0}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.Venues.Domain", "..\Marital.Modules.Venues.Domain\Marital.Modules.Venues.Domain.csproj", "{276BC4CE-58B0-452E-84AC-7D857EA70A2E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.Venues.Application", "..\Marital.Modules.Venues.Application\Marital.Modules.Venues.Application.csproj", "{3A1E9EAE-F6A9-4BC4-88CA-71AAB84F22D3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.Venues.Infrastructure", "..\Marital.Modules.Venues.Infrastructure\Marital.Modules.Venues.Infrastructure.csproj", "{FAE0B61A-8FB0-46B7-8D1D-D1320273D0F9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Marital.Modules.Venues.Presentation", "..\Marital.Modules.Venues.Presentation\Marital.Modules.Venues.Presentation.csproj", "{FEE64704-9C6C-4BB2-94E2-EE039A37741E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Marital.Modules.MMDA.PublicApi", "..\Marital.Modules.MMDA.PublicApi\Marital.Modules.MMDA.PublicApi.csproj", "{03725420-8BDA-467F-9D49-E309D729D2E0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{43ACB747-D0C6-4D89-985A-2AAE607CEA3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43ACB747-D0C6-4D89-985A-2AAE607CEA3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43ACB747-D0C6-4D89-985A-2AAE607CEA3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43ACB747-D0C6-4D89-985A-2AAE607CEA3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28CA7AE2-AC28-4A08-8901-C7A1D19921F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28CA7AE2-AC28-4A08-8901-C7A1D19921F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28CA7AE2-AC28-4A08-8901-C7A1D19921F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28CA7AE2-AC28-4A08-8901-C7A1D19921F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2039BE80-AD87-4562-906D-6134E7F0EA68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2039BE80-AD87-4562-906D-6134E7F0EA68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2039BE80-AD87-4562-906D-6134E7F0EA68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2039BE80-AD87-4562-906D-6134E7F0EA68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{355F3D83-614E-46D9-895F-E9007DDDF2B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{355F3D83-614E-46D9-895F-E9007DDDF2B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{355F3D83-614E-46D9-895F-E9007DDDF2B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{355F3D83-614E-46D9-895F-E9007DDDF2B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A12570D-600A-4DEC-8E26-B8099C20285E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A12570D-600A-4DEC-8E26-B8099C20285E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A12570D-600A-4DEC-8E26-B8099C20285E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A12570D-600A-4DEC-8E26-B8099C20285E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7312A3D-39C8-4906-B034-E33F633A2732}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7312A3D-39C8-4906-B034-E33F633A2732}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7312A3D-39C8-4906-B034-E33F633A2732}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7312A3D-39C8-4906-B034-E33F633A2732}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6865B45C-758A-42B6-9D56-B48CE7070649}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6865B45C-758A-42B6-9D56-B48CE7070649}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6865B45C-758A-42B6-9D56-B48CE7070649}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6865B45C-758A-42B6-9D56-B48CE7070649}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DCD2819-F376-4E4D-B478-B6658BDFB127}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DCD2819-F376-4E4D-B478-B6658BDFB127}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DCD2819-F376-4E4D-B478-B6658BDFB127}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DCD2819-F376-4E4D-B478-B6658BDFB127}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D574496-EC94-4B23-98E8-F62EC20120BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D574496-EC94-4B23-98E8-F62EC20120BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D574496-EC94-4B23-98E8-F62EC20120BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D574496-EC94-4B23-98E8-F62EC20120BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2C49B4E-9C15-45F0-B82D-FB11F998D48A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2C49B4E-9C15-45F0-B82D-FB11F998D48A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2C49B4E-9C15-45F0-B82D-FB11F998D48A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2C49B4E-9C15-45F0-B82D-FB11F998D48A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E619B6BB-67EA-4D27-BCCC-4A7D0F84FDC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E619B6BB-67EA-4D27-BCCC-4A7D0F84FDC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E619B6BB-67EA-4D27-BCCC-4A7D0F84FDC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E619B6BB-67EA-4D27-BCCC-4A7D0F84FDC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3E6A071-9910-49C6-B6F3-8B4BF9C8AC26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3E6A071-9910-49C6-B6F3-8B4BF9C8AC26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3E6A071-9910-49C6-B6F3-8B4BF9C8AC26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3E6A071-9910-49C6-B6F3-8B4BF9C8AC26}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18151A2C-97EB-4E4D-B553-7D07153D1924}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18151A2C-97EB-4E4D-B553-7D07153D1924}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18151A2C-97EB-4E4D-B553-7D07153D1924}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18151A2C-97EB-4E4D-B553-7D07153D1924}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2728B939-5E01-45F2-8805-5C68831858A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2728B939-5E01-45F2-8805-5C68831858A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2728B939-5E01-45F2-8805-5C68831858A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2728B939-5E01-45F2-8805-5C68831858A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{276BC4CE-58B0-452E-84AC-7D857EA70A2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{276BC4CE-58B0-452E-84AC-7D857EA70A2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{276BC4CE-58B0-452E-84AC-7D857EA70A2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{276BC4CE-58B0-452E-84AC-7D857EA70A2E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A1E9EAE-F6A9-4BC4-88CA-71AAB84F22D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A1E9EAE-F6A9-4BC4-88CA-71AAB84F22D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A1E9EAE-F6A9-4BC4-88CA-71AAB84F22D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A1E9EAE-F6A9-4BC4-88CA-71AAB84F22D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FAE0B61A-8FB0-46B7-8D1D-D1320273D0F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAE0B61A-8FB0-46B7-8D1D-D1320273D0F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAE0B61A-8FB0-46B7-8D1D-D1320273D0F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAE0B61A-8FB0-46B7-8D1D-D1320273D0F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FEE64704-9C6C-4BB2-94E2-EE039A37741E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEE64704-9C6C-4BB2-94E2-EE039A37741E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEE64704-9C6C-4BB2-94E2-EE039A37741E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEE64704-9C6C-4BB2-94E2-EE039A37741E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03725420-8BDA-467F-9D49-E309D729D2E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03725420-8BDA-467F-9D49-E309D729D2E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03725420-8BDA-467F-9D49-E309D729D2E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03725420-8BDA-467F-9D49-E309D729D2E0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{51F3C1EA-990E-4928-94D9-E55ABE2ADA80} = {5AE80EBC-0E8C-4821-BF2A-94EA7D31D671}
+		{6A807C4F-E375-4DFD-BDAE-B48D74EBDE2C} = {5AE80EBC-0E8C-4821-BF2A-94EA7D31D671}
+		{43ACB747-D0C6-4D89-985A-2AAE607CEA3A} = {51F3C1EA-990E-4928-94D9-E55ABE2ADA80}
+		{578CAB25-B070-49BC-A3CD-0C6A263EE441} = {6A807C4F-E375-4DFD-BDAE-B48D74EBDE2C}
+		{2039BE80-AD87-4562-906D-6134E7F0EA68} = {578CAB25-B070-49BC-A3CD-0C6A263EE441}
+		{355F3D83-614E-46D9-895F-E9007DDDF2B5} = {578CAB25-B070-49BC-A3CD-0C6A263EE441}
+		{7A12570D-600A-4DEC-8E26-B8099C20285E} = {578CAB25-B070-49BC-A3CD-0C6A263EE441}
+		{A7312A3D-39C8-4906-B034-E33F633A2732} = {578CAB25-B070-49BC-A3CD-0C6A263EE441}
+		{66AFB8CC-9807-4028-B259-E9C22D562B0C} = {5AE80EBC-0E8C-4821-BF2A-94EA7D31D671}
+		{6865B45C-758A-42B6-9D56-B48CE7070649} = {66AFB8CC-9807-4028-B259-E9C22D562B0C}
+		{7DCD2819-F376-4E4D-B478-B6658BDFB127} = {66AFB8CC-9807-4028-B259-E9C22D562B0C}
+		{1D574496-EC94-4B23-98E8-F62EC20120BC} = {66AFB8CC-9807-4028-B259-E9C22D562B0C}
+		{E2C49B4E-9C15-45F0-B82D-FB11F998D48A} = {66AFB8CC-9807-4028-B259-E9C22D562B0C}
+		{57123F32-DD82-4818-9480-679C86661C33} = {6A807C4F-E375-4DFD-BDAE-B48D74EBDE2C}
+		{E619B6BB-67EA-4D27-BCCC-4A7D0F84FDC9} = {57123F32-DD82-4818-9480-679C86661C33}
+		{A3E6A071-9910-49C6-B6F3-8B4BF9C8AC26} = {57123F32-DD82-4818-9480-679C86661C33}
+		{18151A2C-97EB-4E4D-B553-7D07153D1924} = {57123F32-DD82-4818-9480-679C86661C33}
+		{2728B939-5E01-45F2-8805-5C68831858A7} = {57123F32-DD82-4818-9480-679C86661C33}
+		{9B7BDCBA-B311-46DA-BE55-97ACC0BD16B0} = {6A807C4F-E375-4DFD-BDAE-B48D74EBDE2C}
+		{276BC4CE-58B0-452E-84AC-7D857EA70A2E} = {9B7BDCBA-B311-46DA-BE55-97ACC0BD16B0}
+		{3A1E9EAE-F6A9-4BC4-88CA-71AAB84F22D3} = {9B7BDCBA-B311-46DA-BE55-97ACC0BD16B0}
+		{FAE0B61A-8FB0-46B7-8D1D-D1320273D0F9} = {9B7BDCBA-B311-46DA-BE55-97ACC0BD16B0}
+		{FEE64704-9C6C-4BB2-94E2-EE039A37741E} = {9B7BDCBA-B311-46DA-BE55-97ACC0BD16B0}
+		{03725420-8BDA-467F-9D49-E309D729D2E0} = {578CAB25-B070-49BC-A3CD-0C6A263EE441}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6846AF38-8C01-4473-85A3-4E5F175DE174}
+	EndGlobalSection
+EndGlobal
